@@ -1,0 +1,34 @@
+[
+    {
+        "id": "prod_6ab013b81d4c05.47580295",
+        "product_name": "Mechanical Gaming Keyboard (RGB Edition)",
+        "quantity": 13,
+        "price": 99.99,
+        "datetime_submitted": "2026-09-20 17:11:20",
+        "total_value": 1299.87
+    },
+    {
+        "id": "prod_6ab013b8257cc8.91923478",
+        "product_name": "Ergonomic Wireless Mouse",
+        "quantity": 25,
+        "price": 39.5,
+        "datetime_submitted": "2026-09-20 17:11:20",
+        "total_value": 987.5
+    },
+    {
+        "id": "prod_6ab013b82ac3a5.05416666",
+        "product_name": "27-inch 4K UHD Monitor",
+        "quantity": 5,
+        "price": 349,
+        "datetime_submitted": "2026-09-20 17:11:20",
+        "total_value": 1745
+    },
+    {
+        "id": "prod_6ab0149871eb94.77838660",
+        "product_name": "USB-C Fast Charging Hub",
+        "quantity": 15,
+        "price": 45,
+        "datetime_submitted": "2026-09-20 17:15:04",
+        "total_value": 675
+    }
+]

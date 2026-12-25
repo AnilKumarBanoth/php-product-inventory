@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+  <product id="prod_6ab013b81d4c05.47580295">
+    <product_name>Mechanical Gaming Keyboard (RGB Edition)</product_name>
+    <quantity>13</quantity>
+    <price>99.99</price>
+    <datetime_submitted>2026-09-20 17:11:20</datetime_submitted>
+    <total_value>1299.87</total_value>
+  </product>
+  <product id="prod_6ab013b8257cc8.91923478">
+    <product_name>Ergonomic Wireless Mouse</product_name>
+    <quantity>25</quantity>
+    <price>39.50</price>
+    <datetime_submitted>2026-09-20 17:11:20</datetime_submitted>
+    <total_value>987.50</total_value>
+  </product>
+  <product id="prod_6ab013b82ac3a5.05416666">
+    <product_name>27-inch 4K UHD Monitor</product_name>
+    <quantity>5</quantity>
+    <price>349.00</price>
+    <datetime_submitted>2026-09-20 17:11:20</datetime_submitted>
+    <total_value>1745.00</total_value>
+  </product>
+  <product id="prod_6ab0149871eb94.77838660">
+    <product_name>USB-C Fast Charging Hub</product_name>
+    <quantity>15</quantity>
+    <price>45.00</price>
+    <datetime_submitted>2026-09-20 17:15:04</datetime_submitted>
+    <total_value>675.00</total_value>
+  </product>
+</products>

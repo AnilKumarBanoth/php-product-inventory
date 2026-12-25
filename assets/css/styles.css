@@ -1,0 +1,66 @@
+/**
+ * Product Inventory Custom Styles
+ */
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+    color: #2c3e50;
+}
+
+.card {
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+.table > :not(caption) > * > * {
+    padding: 0.85rem 1.25rem;
+}
+
+.table-light {
+    background-color: #f8fafc;
+}
+
+.table th {
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #475569;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+.sum-total-row {
+    background-color: #e2e8f0 !important;
+    font-size: 1.05rem;
+}
+
+.sum-total-row td {
+    font-weight: 700;
+    color: #0f172a;
+    border-top: 2px solid #94a3b8 !important;
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+}
+
+.badge-currency {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    font-weight: 600;
+    padding: 0.35rem 0.65rem;
+    border-radius: 0.375rem;
+}
+
+.btn-action {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.825rem;
+    border-radius: 0.375rem;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 0.25rem rgba(59, 130, 246, 0.2);
+}
